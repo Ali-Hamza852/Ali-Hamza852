@@ -29,15 +29,6 @@ I am a fresh Computer Science graduate and an AI enthusiast dedicated to buildin
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ali-Hamza852&show_icons=true&theme=tokyonight&count_private=true" alt="Ali's Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ali-Hamza852&layout=compact&theme=tokyonight&hide=html,css" alt="Top Languages" />
-</p>
-
----
-
 ### 🌟 Featured Projects
 
 #### 🤖 [ShopSync: Smart Product Matching](https://github.com/Ali-Hamza852/ShopSync)
@@ -54,8 +45,8 @@ A sophisticated Vision-Language space hosted on Hugging Face, focused on visual 
 ### 📫 Connect with Me
 
 <p align="left">
-<a href="https://linkedin.com/in/your-profile" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Ali Hamza" height="30" width="40" /></a>
-<a href="mailto:your-email@example.com" target="blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="30" /></a>
+<a href="https://linkedin.com/in/iam-ali-hamza/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Ali Hamza" height="30" width="40" /></a>
+<a href="mailto:iamalihamza852@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="30" /></a>
 </p>
 
 ---
